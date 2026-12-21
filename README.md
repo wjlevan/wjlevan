@@ -4,7 +4,7 @@ My work spans event-driven services, workflow orchestration, and developer infra
 
 I'm currently exploring agent orchestration, execution environments, and automated verification for AI-driven software development.
 
-### Selected open source work
+### Contribution highlights
 
 **[Grafana Loki](https://github.com/grafana/loki/pull/27221) · Backend reliability**  
 Corrected how the compactor distinguishes database failures from missing delete requests and added regression coverage for canceled queries.
